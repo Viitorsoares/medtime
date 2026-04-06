@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+
+    /* FONT */
+    --font-manrope-primary: "IManrope";
+    --font-publicsans-secundary: "Public Sans";
+
+    --text-40: 40px;
+    --text-18: 18px;
+
+    /* COLORS */
+    --color-*: initial;
+    --color-blue-primary: #007AFF;
+    --color-green-sucess: #22C55E;
+    --color-alert: #F97316; 
+    --color-backgraund: #F8FAFC;
+    --color-background-navegation: #F1F5F9;
+    --color-text-primary: #1E293B;
+    --color-text-secondary: #64748B;
+    --color-cards-blackgraund: #ffffff;
+    --color-borders-dividers: #E2E8F0;
+    --color-successful-fund: #DCFCE7;
+    --color-alert-fund: #FFEDD5;
+    --color-selection_fund: #EFF6FF;
+
+    --spacing-mobile: 390px; 
+}
+
